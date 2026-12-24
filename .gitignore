@@ -128,3 +128,26 @@ dist
 .yarn/build-state.yml
 .yarn/install-state.gz
 .pnp.*
+
+# ---------- 安全加固：环境变量与密钥/证书 ----------
+# 忽略所有 .env* 文件，仅保留示例 .env.example
+.env.*
+!.env.example
+
+# 私钥、证书与凭据文件
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.jks
+*.keystore
+id_rsa
+id_ed25519
+secrets/
+credentials*.json
+
+# 依赖与构建产物
+node_modules/
+dist/
