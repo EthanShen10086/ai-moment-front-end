@@ -1,0 +1,15 @@
+# 当前仓库尚无 package.json / 锁文件，因此暂不配置 npm 生态；
+# 后续加入前端依赖后，请补充对应目录的 npm 更新配置。
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: "/"
+    schedule:
+      interval: weekly
+      day: monday
+      timezone: Asia/Shanghai
+    open-pull-requests-limit: 3
+    groups:
+      github-actions:
+        patterns:
+          - "*"

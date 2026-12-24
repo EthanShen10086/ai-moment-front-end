@@ -1,0 +1,12 @@
+# gitleaks 配置：沿用官方默认规则集
+title = "ai-moment-front-end gitleaks config"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "构建产物与依赖目录"
+paths = [
+  '''(^|/)node_modules/''',
+  '''(^|/)dist/''',
+]
